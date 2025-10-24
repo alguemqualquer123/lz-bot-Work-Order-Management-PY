@@ -21,10 +21,16 @@ Siga os passos abaixo para configurar e executar o bot em seu ambiente.
 
 ### 1. Pré-requisitos
 
-- **Python 3.8+**
-- **Servidor de Banco de Dados MySQL** ou MariaDB.
-- Uma **Aplicação de Bot** criada no Portal de Desenvolvedores do Discord.
-  - O bot precisa ter as **Privileged Gateway Intents** (`Server Members Intent`) ativadas no portal.
+ - **Software:**
+   - **Python 3.8+**: A linguagem de programação base do projeto.
+   - **MySQL ou MariaDB**: O sistema de gerenciamento de banco de dados para armazenar os dados das Ordens de Serviço.
+ - **Bibliotecas Python (`requirements.txt`):**
+   - `discord.py`: A biblioteca principal para interagir com a API do Discord.
+   - `aiomysql`: Driver assíncrono para conectar ao banco de dados MySQL.
+   - `python-dotenv`: Para gerenciar variáveis de ambiente a partir de um arquivo `.env`.
+ - **Conta de Desenvolvedor Discord:**
+   - Uma **Aplicação de Bot** criada no Portal de Desenvolvedores do Discord.
+   - O bot precisa ter as **Privileged Gateway Intents** (`Server Members Intent`) ativadas no portal.
 
 ### 2. Instalação das Dependências
 
