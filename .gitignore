@@ -1,0 +1,16 @@
+# Arquivo de configuração com segredos
+# .env
+
+# Ambiente Virtual do Python
+/venv/
+
+# Arquivos de cache do Python
+__pycache__/
+*.pyc
+
+# Pasta para arquivos de cache gerados
+/cache/
+
+# Arquivos de configuração de IDEs
+.vscode/
+.idea/
